@@ -74696,6 +74696,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1758004425}
     m_Modifications:
+    - target: {fileID: 137415727918428608, guid: bc3dd29916ce9d3419aba44d0d5bc872, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 72a2c1fad4bace74f8da24740bf40d89, type: 2}
     - target: {fileID: 1336841924710946, guid: bc3dd29916ce9d3419aba44d0d5bc872, type: 3}
       propertyPath: m_Name
       value: Great_white_shark_prefab
